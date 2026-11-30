@@ -10782,7 +10782,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500544839</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.2</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -14916,8 +14916,8 @@
       </categories>
       <title><![CDATA[BDSM suaugusiųjų surišimo rinkinys, 28 vnt.]]></title>
       <description><![CDATA[<p>Puiki dovana jūsų mylimiesiems ir draugams gimimo dieną, medaus mėnuo, Kalėdos, Helovinas, Naujieji metai, Šv. Valentino diena.<br />100% netoksiška ir nekenksminga medžiaga ir ilgaamžė premium medžiaga.<br />Reguliuojamo dydžio, tinka beveik visiems<br />Tai labai patogu ir ilgalaikė!<br />100% pasitenkinimas</p>]]></description>
-      <price>34.66</price>
-      <old_price>39.99</old_price>
+      <price>39.99</price>
+      <old_price>44.90</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/791/562/68/79156268/bdsm-suaugusiuju-surisimo-rinkinys-28-vnt-6a65a-pigiau_reference.jpg]]></image>
@@ -14928,7 +14928,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500509944</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.95</weight>
     </product>
     <product>
@@ -16753,7 +16753,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500530764</barcode>
-      <quantity>2</quantity>
+      <quantity>100</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -25327,8 +25327,8 @@
       </categories>
       <title><![CDATA[BDSM varpos narvas vyrams]]></title>
       <description><![CDATA[<p>Tirpumo ląstelė: tirpumo ląstelė yra idealus bondyvus sekso žaislas moterims, norinčioms išlaikyti savo vyrų ar vergų tirpumą. Tai negali būti bet kokia pora BDSM sekso žaislų dėžutėje.<br />LĄSTELĖS MEDŽIAGA: ši tirpi ląstelė pagaminta iš nailono, o paviršius lygus, gerai prilaikantis kūno išlinkimą ir nesukeliantis alergijos, lengvai valomas ir patvarus.<br />MAŽOJI LĄSTELĖ: mažoji varpos ląstelė yra naujausia plėtra su oro angomis, užtikrinančiomis puikų oro pralaidumą. Oda gerai kvėpuoja, bet skylė uretros gale sukelia komfortabulių šlapinimąsi.</p>]]></description>
-      <price>25.90</price>
-      <old_price>29.99</old_price>
+      <price>29.99</price>
+      <old_price>35.90</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/791/562/78/79156278/bdsm-varpos-narvas-vyrams-75b3c-pigiau_reference.jpg]]></image>
@@ -27349,7 +27349,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500346211</barcode>
-      <quantity>5</quantity>
+      <quantity>4</quantity>
       <weight>1.0</weight>
       <attributes>
         <attribute title="Tipas">Dubenėliai</attribute>
@@ -29278,7 +29278,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500512067</barcode>
-      <quantity>1</quantity>
+      <quantity>10</quantity>
       <weight>0.53</weight>
       <attributes>
         <attribute title="Spalva">Rožinė</attribute>
@@ -34730,7 +34730,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495671831</barcode>
-      <quantity>1</quantity>
+      <quantity>100</quantity>
       <weight>0.52</weight>
       <attributes>
         <attribute title="Tipas">Epiliatorius</attribute>
@@ -35864,7 +35864,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500501092</barcode>
-      <quantity>1</quantity>
+      <quantity>100</quantity>
       <weight>3.34</weight>
       <attributes>
         <attribute title="Spalva">Įvairių spalvų</attribute>
@@ -38474,25 +38474,25 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>100</quantity>
+          <quantity>0</quantity>
           <barcode>5410500525289</barcode>
           <price>0.00</price>
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>100</quantity>
+          <quantity>0</quantity>
           <barcode>5410500519257</barcode>
           <price>10.46</price>
         </variant>
         <variant group_title="Dydis">
           <title>L</title>
-          <quantity>100</quantity>
+          <quantity>0</quantity>
           <barcode>5410500519240</barcode>
           <price>10.46</price>
         </variant>
         <variant group_title="Dydis">
           <title>XL</title>
-          <quantity>100</quantity>
+          <quantity>0</quantity>
           <barcode>5410500519233</barcode>
           <price>10.46</price>
         </variant>
@@ -39970,7 +39970,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>3</quantity>
+          <quantity>2</quantity>
           <barcode>5410500538111</barcode>
           <price>0.00</price>
         </variant>
@@ -51347,7 +51347,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>2</quantity>
+          <quantity>1</quantity>
           <barcode>5410500576373</barcode>
           <price>0.00</price>
         </variant>
@@ -57070,7 +57070,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>2</quantity>
+          <quantity>100</quantity>
           <barcode>5410500537992</barcode>
           <price>1.90</price>
         </variant>
@@ -57082,7 +57082,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>L</title>
-          <quantity>4</quantity>
+          <quantity>3</quantity>
           <barcode>5410500534335</barcode>
           <price>1.90</price>
         </variant>
@@ -60815,7 +60815,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>3</quantity>
+          <quantity>2</quantity>
           <barcode>5410500535707</barcode>
           <price>2.51</price>
         </variant>
@@ -64468,7 +64468,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>1</quantity>
+          <quantity>100</quantity>
           <barcode>5410500502365</barcode>
           <price>0.00</price>
         </variant>
@@ -79169,7 +79169,7 @@
       </categories>
       <title><![CDATA[Magnetiniai blokeliai]]></title>
       <description><![CDATA[<p>Pasiruoškite patirti magnetinių žaislų malonumą su šiuo nauju magnetinių kubelių rinkiniu! Statykite pilis ir pradėkite nuotykius miške. Magnetiniai blokeliai atveria galimybių pasaulį nuo paprastos iki sudėtingos konstrukcijos. Išlaisvinkite vaikų vaizduotę su mūsų magnetiniu atviru žaidimų rinkiniu. Vaikai netgi gali pastatyti miško automobilių stovėjimo aikštelę savo žaisliniams automobiliams pastatyti. Išlaisvinkite savo vaikų kūrybiškumą ir mėgaukitės valandų valandas vaidinančio žaidimo! Skirtingai nuo kitų magnetinių žaislų, šis magnetinių kaladėlių rinkinys turi itin tvirtus vidinius magnetus, todėl mažiesiems lengviau suklijuoti kaladėles ir konstrukcijas padaryti tvirtas. O užapvalinti kraštai ir tinkamas dydis nepakenks mažoms rankytėms. Padeda vaikams giliau suprasti struktūrų pasaulį ir sužinoti apie magnetines savybes. Rekomenduojama vaikams nuo 3 metų.</p>]]></description>
-      <price>25.90</price>
+      <price>29.90</price>
       <old_price>35.90</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
@@ -87241,7 +87241,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495637165</barcode>
-      <quantity>3</quantity>
+      <quantity>1</quantity>
       <weight>0.45</weight>
       <attributes>
         <attribute title="Matmenys (cm)">14 x 7 x 3</attribute>
@@ -99846,7 +99846,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500344415</barcode>
-      <quantity>1</quantity>
+      <quantity>5</quantity>
       <weight>0.5</weight>
       <attributes>
         <attribute title="Tipas">Sistemos nuo lojimo</attribute>
@@ -103171,7 +103171,7 @@
       <description><![CDATA[<p>Puikus dydis kelioms katėms. Šis erdvus apvalus tunelis puikiai tinka katėms persekioti ir katėms, kurios mėgsta pasislėpti nepastebimos.<br /><br />Daugiafunkcinis: tunelį galima lengvai transformuoti į apskritimo arba pusmėnulio formą vos per kelias minutes.<br /><br />Katės mėgsta miegoti ant centrinės pagalvėlės lovos arba prisiglausti tunelio viduje. Puiki dovana jūsų augintiniams.<br /><br />Daugeliui gyvūnų guolis tampa mėgstama vieta, kurioje jie praleidžia daug laiko: ilsisi, žaidžia ir net valgo. Tai puiki alternatyva tiems, kurie nori atpratinti savo augintinį nuo miegojimo ant lovos, nes šiuolaikiniai gultai suteikia didelį komfortą ir lengvai pakeičia lovą. Jie yra minkšti ir gerai izoliuoja nuo šaltų grindų, todėl jūsų augintiniui suteikia galimybę gerai išsimiegoti ir gerai pailsėti. <br /><br />Dauguma šiuolaikinių gultų yra pagaminti iš natūralių medžiagų ir turi nuimamus užvalkalus, kuriuos lengva valyti ir skalbti, todėl namuose išlieka švara ir gaiva. Gultas taip pat gali tapti stilingu interjero elementu, suteikiančiu jaukumo ir harmoningai įsiliejančiu į aplinką. Jūsų mėgstamas augintinis gali mėgautis stilinga asmenine erdve ir puikiai pailsėti po aktyvios dienos!<br /><br />Matmenys: 30 x 100 cm.</p>]]></description>
       <price>30.79</price>
       <old_price>35.99</old_price>
-      <delivery_text>20 d.d.</delivery_text>
+      <delivery_text>45 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/623/15/80962315/kaciu-tunelis-3ecdd-pigiau_reference.jpg]]></image>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/623/15/80962315/kaciu-tunelis-c29a6-atsiliepimai_reference.jpg]]></image>
@@ -103181,7 +103181,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495672982</barcode>
-      <quantity>1</quantity>
+      <quantity>100</quantity>
       <weight>1.15</weight>
       <attributes>
         <attribute title="Tipas">Pliušiniai</attribute>
@@ -104016,8 +104016,8 @@
       </categories>
       <title><![CDATA[Vaikiškas daktaro rinkinys su vežimėliu Little Doctor]]></title>
       <description><![CDATA[<p>Žaislas pagamintas iš patogaus vežimėlio ant ratukų, kurį galima greitai perkelti į bet kurią vietą. Rinkinį sudaro 24 priedai, reikalingi norint žaisti mažąjį daktarą. EKG skydelis turi šviesos funkciją (mirksi raudonas diodas) ir garsą (matavimo garsas, žadintuvas, širdies plakimas), maitinamas iš 2 AA 1,5 V baterijų (nepridedama). Stetoskopas ir termometras taip pat turi šviesos ir garso efektą. Stetoskopas skleidžia širdies plakimo garsą ir apie tai signalizuoja raudonu šviesos diodu. Termometras skleidžia matavimo garsą ir užsidega raudonas šviesos diodas. Diagnostinis veidrodis apšviestas.</p>]]></description>
-      <price>51.99</price>
-      <old_price>59.99</old_price>
+      <price>117.09</price>
+      <old_price>125.99</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/615/95/80961595/vaikiskas-daktaro-rinkinys-su-vezimeliu-little-doctor-c6767_reference.jpg]]></image>
@@ -104640,8 +104640,8 @@
       </categories>
       <title><![CDATA[Žaislų grožio salonas lagamine]]></title>
       <description><![CDATA[<p>Kiekvienam mažam Frozen gerbėjui patiks šis nešiojamas makiažo krepšys, pripildytas priedų! Į rinkinį įeina: kosmetinė su rankena ir dirželiu, plaukų džiovintuvas, šukos, du lūpų dažai, trys nagų lakai, buteliukas kvepalų, papuošalai: karoliai, dvi apyrankės ir trys žiedai, veidrodis iš organinio stiklo, du sulankstomos šoninės lentynos, lipdukai, kad patys papuoštumėte rinkinį. Pagaminta iš patvaraus plastiko. Kosmetikos krepšelio priekį puošia ledo žvaigždė. Visi aksesuarai yra žaislai ir iš tikrųjų nelakuoja vaiko lūpų ar nagų. Rekomenduojama vaikams nuo 3 metų, nes yra smulkių dalių. Uždaros kosmetinės išmatavimai: plotis 25 cm, aukštis 22 cm, gylis 9 cm. Padovanokite savo mažajai princesei unikalią dovaną!</p>]]></description>
-      <price>19.90</price>
-      <old_price>22.99</old_price>
+      <price>34.19</price>
+      <old_price>48.99</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/866/907/50/86690750/zaislu-grozio-salonas-lagamine-frozen-748b1_reference.jpg]]></image>
@@ -114267,7 +114267,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495673651</barcode>
-      <quantity>2</quantity>
+      <quantity>1</quantity>
       <weight>1.2</weight>
       <attributes>
         <attribute title="Tipas">Lavinamieji</attribute>
@@ -122450,7 +122450,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500511428</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.34</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -122481,7 +122481,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500529386</barcode>
-      <quantity>2</quantity>
+      <quantity>1</quantity>
       <weight>0.1</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -123598,7 +123598,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500513309</barcode>
-      <quantity>1</quantity>
+      <quantity>10</quantity>
       <weight>0.45</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -124409,7 +124409,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500510247</barcode>
-      <quantity>1</quantity>
+      <quantity>100</quantity>
       <weight>3.34</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -129751,7 +129751,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500527382</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.18</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -134033,8 +134033,8 @@
       </categories>
       <title><![CDATA[Tikroviškas dildo su nuotolinio valdymo pulteliu]]></title>
       <description><![CDATA[<p>Moteriško sekso žaislo medžiaga: šis tikroviškas dildas pagamintas iš skysto silikono, minkšto ir patogaus. Tinka moterų masturbacijai, G taško stimuliacijai ir analiniams žaidimams. Šis liežuvio laimėjimo dildas yra realios formos su reljefine venų tekstūra ir reguliuojamu greičiu, kad jį būtų galima pritaikyti prie jūsų malonumo.<br />Suaugusiųjų žaislo funkcija: dildo funkcija yra vibracija, liežuvio laimėjimas ir automatinis ištraukimas, 6 ištraukimo dažniai, suteikiantys įvairių malonumų.<br />Šis vibratorius turi stiprius siurblius, kurie išlaiko dilusį stabilumą esant stipriai vibracijai ir įėjimo režimams, saugiai pritvirtindami jį prie bet kokio lygaus paviršiaus, kietų grindų, plytelių sienų ar stiklo, kad galėtumėte žaisti ir tirti daugiau padėčių.<br />Vandeniui atsparus vibratorius: vibratorius valdomas belaidžiu nuotolinio valdymo pultu, vibratorius kaitinamas galingu ir stiprią vibraciją sukeliančiu varikliu. Galingas variklis ir USB įkrovimas suteiks ilgalaikį malonumą ir nepamirštamą intymią patirtį. Lengvai nuvaloma, tiesiog nuplaukite vandeniu.</p>]]></description>
-      <price>39.53</price>
-      <old_price>45.99</old_price>
+      <price>45.99</price>
+      <old_price>55.90</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/786/581/89/78658189/tikroviskas-dildo-su-nuotolinio-valdymo-pulteliu-3f1ad-pirkti_reference.jpg]]></image>
@@ -134046,7 +134046,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500513286</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.535</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -138652,7 +138652,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500341339</barcode>
-      <quantity>9</quantity>
+      <quantity>8</quantity>
       <weight>0.15</weight>
       <attributes>
         <attribute title="Tipas">Pjaustyklės</attribute>
