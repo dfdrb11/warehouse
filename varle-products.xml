@@ -3978,7 +3978,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500558713</barcode>
-      <quantity>1</quantity>
+      <quantity>100</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Tipas">Kaiščiai</attribute>
@@ -4002,7 +4002,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500556054</barcode>
-      <quantity>8</quantity>
+      <quantity>7</quantity>
       <weight>0.1</weight>
     </product>
     <product>
@@ -5153,7 +5153,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500512449</barcode>
-      <quantity>100</quantity>
+      <quantity>2</quantity>
       <weight>0.23</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -5178,7 +5178,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500500149</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.21</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -5543,7 +5543,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500508312</barcode>
-      <quantity>13</quantity>
+      <quantity>14</quantity>
       <weight>0.16</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -12088,7 +12088,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500546024</barcode>
-      <quantity>40</quantity>
+      <quantity>41</quantity>
       <weight>0.5</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -14065,7 +14065,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500519875</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.2</weight>
       <attributes>
         <attribute title="Spalva">Raudona</attribute>
@@ -18189,7 +18189,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500500774</barcode>
-      <quantity>100</quantity>
+      <quantity>2</quantity>
       <weight>0.082</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -19029,7 +19029,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500510087</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.24</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -25164,7 +25164,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500509623</barcode>
-      <quantity>100</quantity>
+      <quantity>2</quantity>
       <weight>0.08</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -39654,7 +39654,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500549155</barcode>
-      <quantity>16</quantity>
+      <quantity>17</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -39994,7 +39994,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>XXL</title>
-          <quantity>100</quantity>
+          <quantity>1</quantity>
           <barcode>5410500535257</barcode>
           <price>2.80</price>
         </variant>
@@ -45162,7 +45162,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500549384</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -49518,7 +49518,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>XL</title>
-          <quantity>4</quantity>
+          <quantity>3</quantity>
           <barcode>5410500533376</barcode>
           <price>0.20</price>
         </variant>
@@ -49530,7 +49530,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>XXXL</title>
-          <quantity>100</quantity>
+          <quantity>5</quantity>
           <barcode>5410500533352</barcode>
           <price>0.20</price>
         </variant>
@@ -52293,7 +52293,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>2</quantity>
+          <quantity>3</quantity>
           <barcode>5410500532300</barcode>
           <price>3.81</price>
         </variant>
@@ -65291,7 +65291,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>100</quantity>
+          <quantity>4</quantity>
           <barcode>5410500532997</barcode>
           <price>0.00</price>
         </variant>
@@ -68070,7 +68070,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>100</quantity>
+          <quantity>6</quantity>
           <barcode>5410500538128</barcode>
           <price>0.00</price>
         </variant>
@@ -78596,7 +78596,7 @@
       <description><![CDATA[<p>Po kiekvieno naudojimo jis automatiškai išsivalo, atskiria atliekas nuo švaraus užpildo ir deda jas į atliekų talpyklą įrenginio apačioje.<br /><br />⁃ Patogus valdymas ir stebėjimas:<br />Nuotoliniam valdymui naudokite programėlę (prieinama „Android“ ir „iOS“ sistemoms). Ji padės stebėti augintinio būklę realiuoju laiku. Kiekviena katė gali būti individualiai atpažįstama ir įrašoma, todėl galėsite fiksuoti jos tualeto įpročius. Galite bet kada patikrinti savo katės sveikatos ataskaitas.<br /><br />⁃ UV technologija ir kvapų šalinimas:<br />UV technologija užtikrina, kad tualetas būtų kuo švaresnis. Specialus valymo įrenginys skleidžia ozoną, kad veiksmingai pašalintų nemalonius kvapus. Po kiekvieno valymo ciklo sistema automatiškai pašalina tam tikrus kvapus, todėl oras išlieka gaivus.<br /><br />⁃ Erdvus ir talpus:<br />60 litrų talpos sferinė erdvė tinka katėms, sveriančioms nuo 1,5 kg iki 12 kg. Suderinama su visų tipų grumstų užpildais, įskaitant augalinius (mažesnius nei 5 mm ilgio), mišinius ir bentonito užpildus. Dėl 5 l talpos užpildų dėklo gerokai sumažėja poreikis dažnai pildyti užpildus.<br /><br />⁃ Apsauga nuo netvarkos:<br />Įrenginys turi specialią atramą kojoms, kuri palengvina katės įėjimą ir išėjimą iš kraiko dėklo. Be to, pakojis surenka užpildo likučius, kurie gali likti ant letenų išėjus iš kraiko dėžės, todėl patalpa netampa nešvari.</p>]]></description>
       <price>489.90</price>
       <old_price>550.90</old_price>
-      <delivery_text>100 d.d.</delivery_text>
+      <delivery_text>2-3 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/618/50/80961850/automatine-kaciu-kraiko-deze-su-app-valdymu-7845e_reference.jpg]]></image>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/618/50/80961850/automatine-kaciu-kraiko-deze-su-app-valdymu-5e46c-kaina_reference.jpg]]></image>
@@ -78607,7 +78607,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495673910</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>15.0</weight>
       <attributes>
         <attribute title="Tipas">Tualetai</attribute>
@@ -79182,7 +79182,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500341704</barcode>
-      <quantity>7</quantity>
+      <quantity>6</quantity>
       <weight>0.7</weight>
       <attributes>
         <attribute title="Rekomend. amžius nuo (m.)">3</attribute>
@@ -80788,7 +80788,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495671886</barcode>
-      <quantity>6</quantity>
+      <quantity>5</quantity>
       <weight>2.56</weight>
       <attributes>
         <attribute title="Tipas">Kosmetikos lagaminai</attribute>
@@ -84892,7 +84892,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500526859</barcode>
-      <quantity>100</quantity>
+      <quantity>2</quantity>
       <weight>0.2</weight>
       <attributes>
         <attribute title="Tipas">Žiedai</attribute>
@@ -85387,7 +85387,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500509692</barcode>
-      <quantity>26</quantity>
+      <quantity>25</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Tipas">Movos</attribute>
@@ -91107,7 +91107,7 @@
       <description><![CDATA[<p>Dėmesys detalėms ir glotnios raumeningos dalys tikrai įkvėps jūsų slapčiausias fantazijas. Nesvarbu, ar kolekcionuojate, ar tiesiog ieškote ilgalaikio partnerio, šis sekso žaislas tikrai padarys įspūdį. Nuo išsipūtusių bicepsų iki reljefinio pilvo - atrasite visiškai naują jaudinantį pasaulį! Garantuodama estetinį malonumą, ši lėlė yra puikus būdas įgyvendinti savo fantazijas. <br />Šis didžiulis, storas penis puikiai tiks jūsų intymiems poreikiams patenkinti. Jo tikroviška tekstūra garantuoja jūsų malonumą, o ypatinga konstrukcija leidžia jį pasukti 360° kampu, kad pasiekti orgazmą būtų lengviau nei bet kada anksčiau. Siekiant didesnio stabilumo, jis turi tvirtą nerūdijančio plieno rėmą, todėl galėsite ramiai juo mėgautis. Pasiruoškite patirti malonumą su šia penio lėle su vyrišku liemeniu! <br />Aukštis: 47 cm <br />Krūtinė: 39 cm <br />Klubai: 29 cm <br />Penio ilgis: 20 cm</p>]]></description>
       <price>211.09</price>
       <old_price>242.99</old_price>
-      <delivery_text>100 d.d.</delivery_text>
+      <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/778/199/79/77819979/realistiska-sekso-lele-long-dick-767a3_reference.jpg]]></image>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/778/199/79/77819979/realistiska-sekso-lele-long-dick-65ca4-kaina_reference.jpg]]></image>
@@ -91116,7 +91116,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500529836</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>7.5</weight>
       <attributes>
         <attribute title="Tipas">Lėlės moterims</attribute>
@@ -117498,7 +117498,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500553787</barcode>
-      <quantity>100</quantity>
+      <quantity>3</quantity>
       <weight>0.1</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -125261,7 +125261,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500555316</barcode>
-      <quantity>100</quantity>
+      <quantity>2</quantity>
       <weight>0.11</weight>
       <attributes>
         <attribute title="Elementų skaičius (vnt.)">1</attribute>
@@ -134283,7 +134283,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500558188</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.16</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -134714,7 +134714,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500512456</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>0.21</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -139553,7 +139553,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495637240</barcode>
-      <quantity>100</quantity>
+      <quantity>1</quantity>
       <weight>1.36</weight>
       <attributes>
         <attribute title="Elementų tipas">Nėra</attribute>
@@ -145376,8 +145376,8 @@
       </categories>
       <title><![CDATA[Kompiuterio krepšys]]></title>
       <description><![CDATA[<p>Medžiaga: PU oda Dydis: 38cm*29cm*6cm Spalva: kava, juoda</p>]]></description>
-      <price>36.90</price>
-      <old_price>42.99</old_price>
+      <price>54.14</price>
+      <old_price>68.99</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/813/621/24/81362124/kompiuterio-krepsys-15232-uzsakyti_reference.jpg]]></image>
