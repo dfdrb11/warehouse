@@ -5178,7 +5178,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500500149</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.21</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -5322,7 +5322,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500520147</barcode>
-      <quantity>1</quantity>
+      <quantity>3</quantity>
       <weight>0.16</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -5847,7 +5847,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500508947</barcode>
-      <quantity>41</quantity>
+      <quantity>42</quantity>
       <weight>0.18</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -6069,7 +6069,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500501429</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.11</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -14633,7 +14633,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500520239</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.09</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -17598,14 +17598,14 @@
       <description><![CDATA[<p>Funkcija</p><p>- Spalva: juoda.</p><p>- Medžiaga: silikonas.</p><p>- Dydis: kaip parodyta paveikslėlyje</p><p>- Pagamintas iš aukštos kokybės silikono, minkštas, lankstus ir patogus.</p><p>- Puikiai tinka masturbuojančiam vyrui, kad patirtų orgazmą.</p><p>- Jis gali veiksmingai padėti masažuoti šlaplę.</p><p>- Pakankamai ilgas, kad pasiektų visą šlapimo pūslę.</p><p>- Nepamirškite pirmiausia sterilizuoti zondo ir savo organo.</p><p> </p><p>Į paketą įeina</p><p>1 x šlaplės garso lazdelė</p>]]></description>
       <price>9.59</price>
       <old_price>11.99</old_price>
-      <delivery_text>20 d.d.</delivery_text>
+      <delivery_text>1-2 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/712/249/11/71224911/slaples-dilatatorius-lazda-penis-plug-45-mm-401d0_reference.jpg]]></image>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/712/249/11/71224911/slaples-dilatatorius-lazda-penis-plug-45-mm-6929c-kaina_reference.jpg]]></image>
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500555613</barcode>
-      <quantity>100</quantity>
+      <quantity>7</quantity>
       <weight>0.01</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -19347,7 +19347,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500510216</barcode>
-      <quantity>24</quantity>
+      <quantity>25</quantity>
       <weight>0.1</weight>
       <attributes>
         <attribute title="Spalva">Raudona</attribute>
@@ -28304,7 +28304,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500346754</barcode>
-      <quantity>13</quantity>
+      <quantity>12</quantity>
       <weight>0.45</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -29278,7 +29278,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500512067</barcode>
-      <quantity>60</quantity>
+      <quantity>61</quantity>
       <weight>0.53</weight>
       <attributes>
         <attribute title="Spalva">Rožinė</attribute>
@@ -30321,7 +30321,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500548653</barcode>
-      <quantity>8</quantity>
+      <quantity>9</quantity>
       <weight>0.2</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -39970,7 +39970,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>S</title>
-          <quantity>2</quantity>
+          <quantity>1</quantity>
           <barcode>5410500538111</barcode>
           <price>0.00</price>
         </variant>
@@ -41129,7 +41129,7 @@
       <variants>
         <variant group_title="Dydis">
           <title>Universalus</title>
-          <quantity>100</quantity>
+          <quantity>1</quantity>
           <barcode>5410500549445</barcode>
           <price>0.00</price>
         </variant>
@@ -45162,7 +45162,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500549384</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Spalva">Juoda</attribute>
@@ -46650,7 +46650,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>L</title>
-          <quantity>2</quantity>
+          <quantity>100</quantity>
           <barcode>5410495675426</barcode>
           <price>1.20</price>
         </variant>
@@ -52293,7 +52293,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>3</quantity>
+          <quantity>2</quantity>
           <barcode>5410500532300</barcode>
           <price>3.81</price>
         </variant>
@@ -60815,7 +60815,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>2</quantity>
+          <quantity>1</quantity>
           <barcode>5410500535707</barcode>
           <price>2.51</price>
         </variant>
@@ -67589,7 +67589,7 @@
         </variant>
         <variant group_title="Dydis">
           <title>M</title>
-          <quantity>100</quantity>
+          <quantity>2</quantity>
           <barcode>5410500543412</barcode>
           <price>0.00</price>
         </variant>
@@ -81538,7 +81538,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500547618</barcode>
-      <quantity>31</quantity>
+      <quantity>30</quantity>
       <weight>0.11</weight>
       <attributes>
         <attribute title="Tipas">Antgaliai</attribute>
@@ -84682,7 +84682,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500527641</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.09</weight>
       <attributes>
         <attribute title="Tipas">Žiedai</attribute>
@@ -85048,7 +85048,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500500675</barcode>
-      <quantity>41</quantity>
+      <quantity>42</quantity>
       <weight>0.18</weight>
       <attributes>
         <attribute title="Tipas">Žiedai</attribute>
@@ -86927,7 +86927,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500558706</barcode>
-      <quantity>113</quantity>
+      <quantity>111</quantity>
       <weight>0.055</weight>
       <attributes>
         <attribute title="Tūris (ml)">30</attribute>
@@ -90956,7 +90956,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500542989</barcode>
-      <quantity>44</quantity>
+      <quantity>43</quantity>
       <weight>0.3</weight>
       <attributes>
         <attribute title="Tipas">Masturbatoriai</attribute>
@@ -96299,8 +96299,8 @@
       </categories>
       <title><![CDATA[Infraraudonųjų spindulių terapijos diržas]]></title>
       <description><![CDATA[<div>Kaip jis veikia? Terapinis diržas su raudona šviesa HEADOT turi 200 lustų 660 Nm ir 100 lustų 850 Nm. 660 Nm (matoma raudona šviesa) veikia epidermį ir dermą, skatindama kolageno, suteikiančio odai struktūrą, tvirtumą ir lankstumą, gamybą. Bangos ilgis 850 Nm (nematomas) prasiskverbia į gilesnius audinius, todėl pagreitėja raumenų atsinaujinimas ir sumažėja sąnarių skausmas.<br />3 funkciniai režimai. Įtraukite maitinimo šaltinį, paspauskite įjungti/išjungti nuotolinio valdymo pulte ir palaikykite 3 sekundes, kad pradėtumėte, paspauskite, kad įjungtumėte 660 Nm, 850 Nm ir abu įjungimus. Kiekvienas režimas veikia skirtingomis sąlygomis.<br />5 intensyvios programos, 9 laikmačiai. Paspauskite PWM + - norėdami pakeisti šviesos intensyvumą, P1-P5 - nuo mažo iki didelio. Nustatyti automatinį išjungimą. Galite pasirinkti: laikmačius 10 minučių, 20 minučių, 30 minučių... 90 minučių.<br />Kitas pranašumas. Raudona šviesa gali skatinti odos kolageno augimą, giliai palaikyti odos grožį, apsaugoti odą, užkirsti kelią raukšlėms, susiaurinti poras, skatinti kolageno ir elastino regeneraciją, aerobinį odos kvėpavimą ir pagerinti kraujotaką. Tai pagreitina kapiliarinių ląstelių medžiagų apykaitą ir kraujotaką, tačiau, mūsų klientų atsiliepimu, raudona šviesa emocijas, sumažina įtampą.<br />Dovana moterims ir vyrams. juosta su raudona šviesa Headot yra gerai supakuota ir puiki dovana žmonai, vyrui, tėvui, mamai, draugams, šeimos nariams. Patarimai vartotojui: Nelieskite šviesos diodo srities, laikykite toli nuo aukštos temperatūros, vandens, alyvos. Po naudojimo visada atjunkite įrenginį nuo tinklo.</div>]]></description>
-      <price>34.59</price>
-      <old_price>39.99</old_price>
+      <price>44.90</price>
+      <old_price>50.90</old_price>
       <delivery_text>1-2 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/817/454/15/81745415/harmony-hills-at96-d15df_reference.jpg]]></image>
@@ -97219,7 +97219,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500339978</barcode>
-      <quantity>3</quantity>
+      <quantity>2</quantity>
       <weight>0.42</weight>
       <attributes>
         <attribute title="Tipas">Plaukų garbanojimo žnyplės</attribute>
@@ -98747,8 +98747,8 @@
       </categories>
       <title><![CDATA[Garso galios stiprintuvas]]></title>
       <description><![CDATA[<div>Paprastas, kompaktiškas, bet praktiškas ir galingas garso galios AK-380, kurio max galia 400 W + 400 W, o vardinė galia 40 W + 40 W, patobulinta šemotechnika, įmontuotas Bluetooth 5.0 branduolys ir lustas YD7377, nėra POP, girdimas triukšmo trūkumas įrengiant Bluetooth jungtį, skirtas klientams, kuriems reikalingas HIFI garsas.</div>]]></description>
-      <price>34.67</price>
-      <old_price>39.99</old_price>
+      <price>58.90</price>
+      <old_price>60.90</old_price>
       <delivery_text>1-2 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/817/458/15/81745815/amplifier-ak-380-537b9_reference.jpg]]></image>
@@ -99846,7 +99846,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500344415</barcode>
-      <quantity>15</quantity>
+      <quantity>14</quantity>
       <weight>0.5</weight>
       <attributes>
         <attribute title="Tipas">Sistemos nuo lojimo</attribute>
@@ -106627,8 +106627,8 @@
       </categories>
       <title><![CDATA[Žaidimo figūrėlių rinkinys Roblox]]></title>
       <description><![CDATA[<p>Figūrėlių rinkinys iš populiaraus žaidimo. Figūrėlių dydis nuo 7 cm. Figūros pagamintos iš kokybiško ir saugaus plastiko. Šis rinkinys nepaliks abejingo nė vieno šio žaidimo gerbėjo.</p>]]></description>
-      <price>18.62</price>
-      <old_price>21.99</old_price>
+      <price>21.65</price>
+      <old_price>27.99</old_price>
       <delivery_text>20 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/809/613/75/80961375/zaidimo-figureliu-rinkinys-roblox-wild-west-2a2cb_reference.jpg]]></image>
@@ -111214,7 +111214,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410495672616</barcode>
-      <quantity>9</quantity>
+      <quantity>8</quantity>
       <weight>0.18</weight>
       <attributes>
         <attribute title="Elementų tipas">Nėra</attribute>
@@ -117498,7 +117498,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500553787</barcode>
-      <quantity>3</quantity>
+      <quantity>6</quantity>
       <weight>0.1</weight>
       <attributes>
         <attribute title="CE ženklinimas">Taip</attribute>
@@ -121140,7 +121140,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500556313</barcode>
-      <quantity>14</quantity>
+      <quantity>13</quantity>
       <weight>0.13</weight>
       <attributes>
         <attribute title="Elementų skaičius (vnt.)">1</attribute>
@@ -129390,7 +129390,7 @@
       <description><![CDATA[<p>9 smūgio ir vibracijos režimai. Mes deriname revoliucinę smūginę technologiją ir vibraciją, kad sukurtume ypatingus jausmus. Smūginė dalis puikiai stimuliuoja vyro prostatą 8000 kartų per minutę, vibraciją ir smūgius vienu metu, pasirinkite iš 9 vibracijos ir smūgio režimų, tarsi turėtumėte 9 skirtingus partnerius.<br />Sulankstomas. Lanksčiu analiniu kamščiu galite sukurti savo malonumus. Pakitus būklei, gali lengvai veikti G tašką arba prostatą. Kūną apsauganti silikoninė medžiaga ir ergonominis dizainas leidžia lengvai įkišti kamštį ir neleidžia jam nuslysti.<br />Nuotolinio valdymo atstumas 5-10 m. bevielis nuotolinio valdymo prietaisas leidžia valdyti 9 vibracijos ir šoko rūšis 5-10 m atstumu. Triukšmo slopinimo konstrukcija užtikrina lauko naudojimo konfidencialumą. Taip pat galite ilgai paspausti mygtuką ant nuotolinio valdymo pulto, kad išjungtumėte labai patogų vibratorių.<br />USB įkrova ir 100% atsparumas vandeniui: po 2 valandų įkrovimo vibratorius gali būti naudojamas per 90 minučių. Tai puikus sekso žaislas, suteiksiantis dar daugiau džiaugsmo jūsų kelionėje. Atsparumo vandeniui reitingas: IPX7. Galite naudoti masažo lazdelę vonioje ar net baseine, o tai suteiks Jums dar didesnį seksualinį malonumą.</p>]]></description>
       <price>42.79</price>
       <old_price>49.99</old_price>
-      <delivery_text>20 d.d.</delivery_text>
+      <delivery_text>1-2 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/783/690/39/78369039/vyriskas-vibratorius-su-nuotolinio-valdymo-pulteliu-75fcb_reference.jpg]]></image>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/783/690/39/78369039/vyriskas-vibratorius-su-nuotolinio-valdymo-pulteliu-5fb37-kaina_reference.jpg]]></image>
@@ -129403,7 +129403,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500527450</barcode>
-      <quantity>100</quantity>
+      <quantity>3</quantity>
       <weight>0.16</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -133869,7 +133869,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500558386</barcode>
-      <quantity>6</quantity>
+      <quantity>5</quantity>
       <weight>0.09</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -134283,7 +134283,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500558188</barcode>
-      <quantity>27</quantity>
+      <quantity>28</quantity>
       <weight>0.16</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -134714,7 +134714,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500512456</barcode>
-      <quantity>1</quantity>
+      <quantity>2</quantity>
       <weight>0.21</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
@@ -135468,8 +135468,8 @@
       </categories>
       <title><![CDATA[Triušio vibratorius, rožinis]]></title>
       <description><![CDATA[<p>Apibūdinimas:</p><p>1. Aukštos kokybės medicininė silikoninė medžiaga, bekvapė ir saugi.</p><p>2. 10 greičių Stipri vibracija, kai jaučiamas stūmimo masažas, reguliuokite vibracijos stiprumą.</p><p>3. Prabangus dizainas, turi banguotą ir neslidžią liniją.</p><p>3. Lanksti ir minkšta, galvutės gali sulenkti.</p><p>4. Maitinimas: USB įkrovimas</p><p>5. 100% atsparus vandeniui.</p><p> </p>]]></description>
-      <price>28.09</price>
-      <old_price>32.99</old_price>
+      <price>79.90</price>
+      <old_price>100.90</old_price>
       <delivery_text>1-2 d.d.</delivery_text>
       <images>
         <image><![CDATA[https://lt2.pigugroup.eu/colours/706/495/51/70649551/triusio-vibratorius-rozinis-5d324_reference.jpg]]></image>
@@ -135781,7 +135781,7 @@
       </images>
       <barcode_format>EAN</barcode_format>
       <barcode>5410500510964</barcode>
-      <quantity>1</quantity>
+      <quantity>3</quantity>
       <weight>0.11</weight>
       <attributes>
         <attribute title="Reikalingi elementai">Ne</attribute>
